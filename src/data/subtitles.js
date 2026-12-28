@@ -48,24 +48,16 @@ export const roadSubtitles = {
   ],
   colosseum: [
     'It once held a hundred thousand voices; now it holds the wind.',
-    'Even broken, it still stands tall — ruins are not the end.',
-    "What it means in us: what's left after the noise is who we are.",
   ],
   chichen: [
     'Count the steps — the sky\nwas their calendar.',
-    'They watched the stars to know\nwhen to plant, when to rest.',
-    'What it means in us:\npay attention to the seasons of your life.',
-  ],
+    ],
   machu: [
     'Built on a ridge above the clouds,\nstone cradled by mountains.',
-    "They didn't flatten the land;\nthey listened to it.",
-    'What it means in us:\nbelonging is built with the land, not on it.',
-  ],
+    ],
   taj: [
     'A tear that became marble;\ngrief that became a garden.',
-    'It changes colour from dawn to dusk,\nas if it were still breathing.',
-    'What it means in us:\nlove is the longest thing we build.',
-  ],
+    ],
   rio: [
     'Arms open over the whole city, for everyone and no one.',
     "It doesn't choose who it welcomes; the mountain just opens wide.",
