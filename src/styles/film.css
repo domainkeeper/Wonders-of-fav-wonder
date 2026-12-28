@@ -982,29 +982,6 @@ html.js .site-moon.is-ready {
   pointer-events: none;
 }
 
-.hud__label {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.55rem 0.95rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid rgba(190, 205, 255, 0.24);
-  background: rgba(10, 16, 44, 0.52);
-  backdrop-filter: blur(10px);
-  font-size: clamp(0.54rem, 0.68vw, 0.68rem);
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  line-height: 1;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-}
-
-.hud__label i {
-  font-style: normal;
-  font-weight: 700;
-  color: var(--rose);
-}
-
 .hud__count {
   display: inline-flex;
   align-items: baseline;
@@ -1214,12 +1191,6 @@ html.js .site-moon.is-ready {
     left: 12px;
     top: 12px;
     gap: 0.5rem;
-  }
-
-  .hud__label {
-    padding: 0.46rem 0.72rem 0.42rem;
-    font-size: 0.48rem;
-    letter-spacing: 0.12em;
   }
 
   .sticker__cap {

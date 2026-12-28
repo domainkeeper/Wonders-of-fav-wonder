@@ -24,13 +24,15 @@
  * All lines below are placeholders — replace them with your own.
  */
 export const subtitles = [
-  'Before the maps were drawn,\nwe borrowed the moon.',
-  'It hung over a dark road\nthat had not happened yet.',
-  'Seven wonders waited there —\nstone, shadow, and a little light.',
-  'We only had a scooter,\nand all the time in the world.',
-  "We didn't come to collect them.\nWe came to ask what they know.",
-  'Each one is a mirror\nheld up to our own lives.',
-  'If you listen closely,\nyou might hear what it means in you.',
+  'Mmmm, okay...',
+  "Let's set the lighting first!",
+  'The moooon...',
+  "Is beautiful, isn't it??",
+  'Like I said, I love worldbuilding.',
+  "And what's better<br />than wonders of the world?",
+  'Nothing, except...',
+  'Wonders of my fav wonder!',
+  "Here's the road — let's go!",
 ];
 
 export const roadSubtitles = {
