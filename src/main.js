@@ -10,6 +10,7 @@ import './styles/ending.css';
 import { ScrollTrigger } from './lib/gsap.js';
 import { initSmoothScroll } from './lib/smooth.js';
 import { initMoon } from './scenes/moon.js';
+import { initSky } from './scenes/sky.js';
 import { initFilm } from './scenes/film.js';
 import { initEnding } from './scenes/ending.js';
 
@@ -26,6 +27,7 @@ if (reduced) document.documentElement.classList.add('is-reduced');
 
 const smooth = initSmoothScroll();
 const moon = initMoon();
+initSky();
 const film = initFilm(moon);
 initEnding();
 

@@ -37,19 +37,19 @@ export const subtitles = [
 
 export const roadSubtitles = {
   greatwall: [
-    'A wall that hugs the mountains —\nnot to trap, but to keep close.',
-    'Brick by brick, hand by hand:\nbig things are built slowly.',
-    'What it means in us:\nwe protect what we love.',
+    'A great monument, but not greater than you and me',
+    'The very first time we talked because of that physics question — the greatest thing',
+    'So that is the first wonder out of 7',
   ],
   petra: [
-    'Carved into rose-red rock,\ninvisible until you look closer.',
-    'What looks impossible from outside\nis only patience, chiselled.',
-    'What it means in us:\nbeauty can grow inside the hardest places.',
+    'Petra is so pretty, just like you',
+    'The second wonder is your smile',
+    'And your pretty face ;)',
   ],
   colosseum: [
-    'It once held a hundred thousand voices;\nnow it holds the wind.',
-    'Even broken, it still stands tall —\nruins are not the end.',
-    "What it means in us:\nwhat's left after the noise is who we are.",
+    'It once held a hundred thousand voices; now it holds the wind.',
+    'Even broken, it still stands tall — ruins are not the end.',
+    "What it means in us: what's left after the noise is who we are.",
   ],
   chichen: [
     'Count the steps — the sky\nwas their calendar.',
@@ -67,9 +67,9 @@ export const roadSubtitles = {
     'What it means in us:\nlove is the longest thing we build.',
   ],
   rio: [
-    'Arms open over the whole city,\nfor everyone and no one.',
-    "It doesn't choose who it welcomes;\nthe mountain just opens wide.",
-    'What it means in us:\nmake room for people, always.',
+    'Arms open over the whole city, for everyone and no one.',
+    "It doesn't choose who it welcomes; the mountain just opens wide.",
+    'What it means in us: make room for people, always.',
   ],
   default: [
     'A wonder, seen from the road.',

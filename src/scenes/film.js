@@ -276,12 +276,16 @@ export function initFilm(moon) {
                 : ''
             }
           </div>
-          <figure class="wonder" data-reveal data-delay="0.05" style="--rise:46;left:${plateLeft.toFixed(1)}px;top:${plateTop.toFixed(1)}px;width:${plateW.toFixed(1)}px;height:${plateH.toFixed(1)}px">
+          <figure class="wonder flip-card" data-reveal data-delay="0.05" style="--rise:46;left:${plateLeft.toFixed(1)}px;top:${plateTop.toFixed(1)}px;width:${plateW.toFixed(1)}px;height:${plateH.toFixed(1)}px">
             <span class="wonder__glow" aria-hidden="true"></span>
-            <span class="wonder__frame">
-              <img src="${w.src}" width="${w.w}" height="${w.h}" alt="${w.alt}" loading="eager" decoding="async" draggable="false" style="object-position:${w.pos}" />
-            </span>
-            <span class="wonder__base" aria-hidden="true"></span>
+            <div class="flip-card-inner" onclick="this.classList.toggle('flipped')" tabindex="0" role="button" aria-label="Flip ${w.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">
+              <span class="wonder__frame wonder__frame--front">
+                <img src="${w.src}" alt="${w.alt}" loading="eager" decoding="async" draggable="false" style="object-position:${w.pos}" />
+              </span>
+              <span class="wonder__frame wonder__frame--back">
+                <img src="${w.flipImg || w.src}" alt="${w.alt}" loading="eager" decoding="async" draggable="false" style="object-position:${w.pos}" />
+              </span>
+            </div>
           </figure>
         </article>`;
       })
@@ -390,7 +394,7 @@ export function initFilm(moon) {
     const openCy = lerp(M.openCenterStart[1] * H, M.openCenterEnd[1] * H, zoomU);
     // crisp screen-space surface detail for the extreme close-up; gone well
     // before the moon has zoomed out to its recognisable size
-    const detail = 1 - smooth(clamp(scrollVh / (openingVh * 0.3), 0, 1));
+    const detail = 1 - smooth(clamp(scrollVh / (openingVh * 0.2), 0, 1));
 
     // journey: only after the road entrance is complete does the moon rise
     const riseU = smooth(clamp((scrollVh - openingVh) / (journeyVh * J.moonRise), 0, 1));

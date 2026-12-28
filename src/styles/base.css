@@ -43,8 +43,17 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scrollbar-color: #3a4780 var(--night-0);
+  /* the page is one long film: hide the browser's scrollbar (Lenis still scrolls) */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   background: var(--night-0);
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
 }
 
 body {
