@@ -253,10 +253,12 @@ export function initFilm(moon) {
     wondersEl.innerHTML = wonders
       .map((w, i) => {
         const plateH = (w.bh / 100) * H * plateScale;
-        const plateW = plateH * (w.w / w.h);
         const worldX = geo.wonderX(i);
-        // the stop itself sits at cameraHold(i), so x is stop-local
-        const plateLeft = W * geo.screenX - plateW / 2;
+        // two photos share one box, kept clear of the copy and the right edge
+        const duoW = W * (geo.small ? 0.94 : 0.52);
+        const duoLeft = geo.small
+          ? (W - duoW) / 2
+          : Math.min(W * geo.screenX - duoW * 0.42, W * 0.98 - duoW);
         const plateTop = geo.roadTopAt(worldX) - plateH + 8;
         return `
         <article class="stop stop--${w.id}" data-index="${i}"
@@ -276,16 +278,14 @@ export function initFilm(moon) {
                 : ''
             }
           </div>
-          <figure class="wonder flip-card" data-reveal data-delay="0.05" style="--rise:46;left:${plateLeft.toFixed(1)}px;top:${plateTop.toFixed(1)}px;width:${plateW.toFixed(1)}px;height:${plateH.toFixed(1)}px">
+          <figure class="wonder duo" data-reveal data-delay="0.05" style="--rise:46;--ph:${(plateH * 0.92).toFixed(1)}px;--pw:${(duoW * 0.5).toFixed(1)}px;left:${duoLeft.toFixed(1)}px;top:${plateTop.toFixed(1)}px;width:${duoW.toFixed(1)}px;height:${plateH.toFixed(1)}px">
             <span class="wonder__glow" aria-hidden="true"></span>
-            <div class="flip-card-inner" onclick="this.classList.toggle('flipped')" tabindex="0" role="button" aria-label="Flip ${w.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">
-              <span class="wonder__frame wonder__frame--front">
-                <img src="${w.src}" alt="${w.alt}" loading="eager" decoding="async" draggable="false" style="object-position:${w.pos}" />
-              </span>
-              <span class="wonder__frame wonder__frame--back">
-                <img src="${w.flipImg || w.src}" alt="${w.alt}" loading="eager" decoding="async" draggable="false" style="object-position:${w.pos}" />
-              </span>
-            </div>
+            <span class="duo__card duo__card--main">
+              <span class="wonder__frame"><img src="${w.src}" alt="${w.alt}" decoding="async" draggable="false" /></span>
+            </span>
+            <span class="duo__card duo__card--side">
+              <span class="wonder__frame"><img src="${w.photo2}" alt="Second photo for ${w.name}" decoding="async" draggable="false" /></span>
+            </span>
           </figure>
         </article>`;
       })

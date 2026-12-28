@@ -47,22 +47,28 @@ export const roadSubtitles = {
     'And your pretty face ;)',
   ],
   colosseum: [
-    'It once held a hundred thousand voices; now it holds the wind.',
+    'Like Colosseum had many stories..',
+    'You too have so many funny stories and that is a wonder',
+    'So the third wonder is you while talking :)'
   ],
   chichen: [
-    'Count the steps — the sky\nwas their calendar.',
+    'Legendary pyramid , Legendary you ',
+    'You asking me to become BFF on snapchat',
+    'Another Legendary Moment!!'
     ],
   machu: [
-    'Built on a ridge above the clouds,\nstone cradled by mountains.',
+    'Yea the city of clouds',
+    'But I hate cloud :(',
     ],
-  taj: [
-    'A tear that became marble;\ngrief that became a garden.',
+    rio: [
+      'Bhagwan ki moorti!!',
+      "Bhagwan ka shukriya ki mai tera dost hu 😭",
+      'Bhagwan pe bharosa rakho sab theek ho jaega',
     ],
-  rio: [
-    'Arms open over the whole city, for everyone and no one.',
-    "It doesn't choose who it welcomes; the mountain just opens wide.",
-    'What it means in us: make room for people, always.',
-  ],
+    taj: [
+      'Ok The Wonder of love',
+      'Sensitive topic , let us skip this'
+      ],
   default: [
     'A wonder, seen from the road.',
   ],

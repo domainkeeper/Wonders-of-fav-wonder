@@ -8,7 +8,7 @@
  * Every wonder is drawn as a large photographic plate standing on the far
  * edge of the road — realism against the illustrated night world. `bh` is the
  * landmark's base height in vh; width follows the image's aspect ratio.
- * `flipImg` is shown on the back of the plate when it is tapped.
+ * `photo2` hangs beside the landmark as a second photo.
  */
 import greatwall from '../assets/wonders/greatwall.webp';
 import petra from '../assets/wonders/petra.webp';
@@ -17,13 +17,13 @@ import chichenItza from '../assets/wonders/chichen-itza.webp';
 import machuPicchu from '../assets/wonders/machu-picchu.webp';
 import tajMahal from '../assets/wonders/taj-mahal.webp';
 import rio from '../assets/wonders/rio.webp';
-import flip1 from '../assets/flipped_images/image_1.jpg';
-import flip2 from '../assets/flipped_images/image_2.jpg';
-import flip3 from '../assets/flipped_images/image_3.jpg';
-import flip4 from '../assets/flipped_images/image_4.jpg';
-import flip5 from '../assets/flipped_images/image_5.jpg';
-import flip6 from '../assets/flipped_images/image_6.jpg';
-import flip7 from '../assets/flipped_images/image_7.jpg';
+import side1 from '../assets/flipped_images/image_1.jpg';
+import side2 from '../assets/flipped_images/image_2.jpg';
+import side3 from '../assets/flipped_images/image_3.jpg';
+import side4 from '../assets/flipped_images/image_4.jpg';
+import side5 from '../assets/flipped_images/image_5.jpg';
+import side6 from '../assets/flipped_images/image_6.jpg';
+import side7 from '../assets/flipped_images/image_7.jpg';
 
 export const wonders = [
   {
@@ -39,7 +39,7 @@ export const wonders = [
     shape: 'tall',
     pos: '50% 54%',
     accent: '#ffbd6b',
-    flipImg: flip1,
+    photo2: side1,
   },
   {
     id: 'petra',
@@ -54,7 +54,7 @@ export const wonders = [
     shape: 'arch',
     pos: '50% 50%',
     accent: '#ff9e7a',
-    flipImg: flip2,
+    photo2: side2,
   },
   {
     id: 'colosseum',
@@ -69,7 +69,7 @@ export const wonders = [
     shape: 'round',
     pos: '50% 42%',
     accent: '#ffc98a',
-    flipImg: flip3,
+    photo2: side3,
   },
   {
     id: 'chichen',
@@ -84,7 +84,7 @@ export const wonders = [
     shape: 'step',
     pos: '50% 48%',
     accent: '#ffd27a',
-    flipImg: flip4,
+    photo2: side4,
   },
   {
     id: 'machu',
@@ -99,7 +99,7 @@ export const wonders = [
     shape: 'wide',
     pos: '50% 52%',
     accent: '#8fdcc8',
-    flipImg: flip5,
+    photo2: side5,
   },
   {
     id: 'taj',
@@ -114,7 +114,7 @@ export const wonders = [
     shape: 'dome',
     pos: '50% 44%',
     accent: '#ffe6bd',
-    flipImg: flip6,
+    photo2: side6,
   },
   {
     id: 'rio',
@@ -129,6 +129,6 @@ export const wonders = [
     shape: 'arch',
     pos: '50% 46%',
     accent: '#8ee3e0',
-    flipImg: flip7,
+    photo2: side7,
   },
 ];
