@@ -1430,3 +1430,8 @@ html.js .site-moon.is-ready {
     rotate: var(--tilt);
   }
 }
+
+/* leaving note position adjustment */
+.leaving-note {
+  top: 40% !important;
+}
