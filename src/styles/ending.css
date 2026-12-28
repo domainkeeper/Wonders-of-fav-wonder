@@ -1,0 +1,610 @@
+/* ============================== 04 · ENDING ============================== */
+
+.ending {
+  position: relative;
+  padding: clamp(96px, 14vh, 170px) clamp(18px, 5vw, 72px) clamp(34px, 5vh, 56px);
+  background:
+    radial-gradient(90% 60% at 50% 0%, #f7f0e5 0%, rgba(247, 240, 229, 0) 70%),
+    linear-gradient(180deg, #f1eadf 0%, #ebe1d2 100%);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ending::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: var(--grain);
+  background-size: 240px 240px;
+  opacity: 0.24;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.ending__inner {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.ending__head {
+  position: relative;
+  z-index: 3;
+  max-width: 100%;
+}
+.ending__head .eyebrow {
+  margin-bottom: clamp(1rem, 2vh, 1.6rem);
+  color: var(--rose);
+}
+.ending__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 6vw, 6rem);
+  font-weight: 540;
+  font-variation-settings: 'opsz' 144, 'SOFT' 70, 'WONK' 1;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.ending__title em {
+  font-style: italic;
+  font-weight: 380;
+  color: var(--rose);
+}
+
+/* cork-board scrapbook */
+.board {
+  position: relative;
+  width: 100%;
+  height: clamp(600px, 50vw, 730px);
+  margin-top: clamp(44px, 6vw, 84px);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(255, 250, 240, 0.85) 0%, rgba(255, 250, 240, 0) 42%),
+    radial-gradient(circle at 82% 78%, rgba(214, 190, 160, 0.55) 0%, rgba(214, 190, 160, 0) 55%),
+    linear-gradient(135deg, #e9dcc9 0%, #e2d2bd 52%, #d9c7b1 100%);
+  box-shadow:
+    0 40px 70px -34px rgba(58, 36, 54, 0.55),
+    inset 0 0 0 1px rgba(255, 252, 245, 0.35),
+    inset 0 0 80px rgba(120, 86, 60, 0.18);
+  transform: rotate(-0.7deg);
+}
+
+.board::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: radial-gradient(rgba(94, 70, 54, 0.16) 1px, transparent 1.4px);
+  background-size: 18px 18px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.board__tape {
+  position: absolute;
+  z-index: 9;
+  width: clamp(84px, 9vw, 130px);
+  height: clamp(26px, 2.5vw, 36px);
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(216, 96, 63, 0.82) 0 7px,
+    rgba(247, 200, 168, 0.9) 7px 15px
+  );
+  box-shadow: 0 3px 7px rgba(58, 36, 54, 0.2);
+  clip-path: polygon(2% 12%, 98% 0, 100% 88%, 4% 100%);
+  opacity: 0.92;
+}
+.board__tape--1 {
+  top: -14px;
+  left: 8%;
+  transform: rotate(-7deg);
+}
+.board__tape--2 {
+  top: -12px;
+  right: 9%;
+  transform: rotate(5deg);
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(30, 140, 143, 0.8) 0 6px,
+    rgba(176, 222, 212, 0.9) 6px 14px
+  );
+}
+
+.board__doodle {
+  position: absolute;
+  z-index: 1;
+  right: 32%;
+  bottom: 6%;
+  width: clamp(70px, 8vw, 120px);
+  color: rgba(58, 49, 72, 0.35);
+  transform: rotate(-8deg);
+}
+.board__doodle svg {
+  width: 100%;
+  height: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* polaroids */
+.polaroid {
+  position: absolute;
+  z-index: 3;
+}
+.polaroid--greatwall {
+  left: 3.5%;
+  top: 7%;
+  width: 22%;
+  z-index: 3;
+  transform: rotate(-4.5deg);
+}
+.polaroid--greatwall .polaroid__photo {
+  aspect-ratio: 4 / 5;
+}
+.polaroid--greatwall .polaroid__photo img {
+  object-position: 50% 46%;
+}
+.polaroid--rio {
+  left: 28.5%;
+  top: 15%;
+  width: 23%;
+  z-index: 4;
+  transform: rotate(2.6deg);
+}
+.polaroid--rio .polaroid__photo {
+  aspect-ratio: 4 / 5;
+}
+.polaroid--petra {
+  left: 55.5%;
+  top: 5%;
+  width: 28%;
+  z-index: 2;
+  transform: rotate(-2.2deg);
+}
+.polaroid--petra .polaroid__photo {
+  aspect-ratio: 4 / 3;
+}
+.polaroid--petra .polaroid__tape {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(242, 178, 76, 0.9) 0 6px,
+    rgba(250, 226, 160, 0.88) 6px 12px
+  );
+}
+.polaroid--rio .polaroid__tape {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(30, 140, 143, 0.78) 0 5px,
+    rgba(176, 222, 212, 0.9) 5px 11px
+  );
+}
+
+/* the leaving note */
+.leaving-note {
+  position: absolute;
+  z-index: 6;
+  right: 4%;
+  top: 46%;
+  width: 31%;
+  padding: clamp(20px, 2.3vw, 34px) clamp(18px, 2.2vw, 32px) clamp(22px, 2.2vw, 30px)
+    clamp(22px, 2.6vw, 38px);
+  border-radius: 4px;
+  background:
+    linear-gradient(90deg, transparent 0 7.9%, rgba(216, 96, 63, 0.34) 7.9% 8.3%, transparent 8.3%),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 31px,
+      rgba(26, 100, 110, 0.14) 31px 32px
+    ),
+    var(--cream);
+  box-shadow:
+    0 30px 50px -24px rgba(58, 36, 54, 0.55),
+    0 6px 12px rgba(58, 36, 54, 0.14);
+  transform: rotate(2.4deg);
+  font-family: var(--font-hand);
+  font-weight: 600;
+  font-size: clamp(1.2rem, 1.7vw, 1.72rem);
+  line-height: 1.32;
+  color: #3c3448;
+}
+.leaving-note::before {
+  content: '';
+  position: absolute;
+  top: -13px;
+  left: 34%;
+  width: clamp(68px, 7vw, 100px);
+  height: clamp(20px, 1.9vw, 28px);
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(242, 178, 76, 0.9) 0 6px,
+    rgba(250, 226, 160, 0.88) 6px 12px
+  );
+  transform: rotate(-4deg);
+  box-shadow: 0 2px 5px rgba(58, 36, 54, 0.18);
+  clip-path: polygon(2% 10%, 98% 0, 100% 90%, 3% 100%);
+}
+.leaving-note p {
+  margin: 0 0 0.85em;
+}
+.leaving-note__hello {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2vw, 2rem);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.1;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.leaving-note__sign {
+  margin: 0.6em 0 0;
+  text-align: right;
+  color: var(--rose);
+  font-size: 1.12em;
+}
+.leaving-note__sign::before {
+  content: '— ';
+}
+
+/* stickers & hand-written note pinned around the board */
+.board__sticker {
+  z-index: 8;
+}
+.board__sticker--penguins {
+  left: 22%;
+  top: 55%;
+  width: clamp(74px, 8.6vw, 124px);
+  transform: rotate(-8deg);
+}
+.board__sticker--star {
+  left: 51.5%;
+  top: 2%;
+  width: clamp(66px, 7vw, 102px);
+  transform: rotate(13deg);
+}
+.board__sticker--cat {
+  right: 2.5%;
+  top: 14%;
+  width: clamp(72px, 8.2vw, 118px);
+  transform: rotate(8deg);
+}
+.board__hand {
+  position: absolute;
+  z-index: 7;
+  left: 18.5%;
+  bottom: 8.5%;
+  width: 22%;
+  font-size: clamp(1.5rem, 2.4vw, 2.4rem);
+  color: #4b3f66;
+  transform: rotate(-4deg);
+}
+.board__hand svg {
+  width: clamp(70px, 7.5vw, 110px);
+  margin: 0.15rem 0 0 1.8rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ending__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.8rem;
+  margin-top: clamp(42px, 6vh, 70px);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+}
+.ending__foot-dot {
+  opacity: 0.6;
+}
+.ending__top {
+  margin-left: 0.8rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(38, 34, 43, 0.35);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+.ending__top:hover {
+  color: var(--rose);
+  border-color: var(--rose);
+}
+
+/* ---------- responsive ending ---------- */
+
+@media (max-width: 1024px) {
+  .board {
+    height: auto;
+    min-height: 0;
+    padding: 64px 4% 58px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 46px 7%;
+    align-items: start;
+    transform: none;
+  }
+  .board .polaroid,
+  .leaving-note {
+    position: relative;
+    inset: auto;
+    width: 100%;
+  }
+  .polaroid--greatwall {
+    transform: rotate(-3.5deg);
+    justify-self: start;
+    width: 88%;
+  }
+  .polaroid--rio {
+    transform: rotate(2.4deg);
+    justify-self: end;
+    width: 88%;
+    margin-top: 8%;
+  }
+  .polaroid--petra {
+    transform: rotate(-2deg);
+    width: 92%;
+  }
+  .leaving-note {
+    transform: rotate(1.8deg);
+    font-size: clamp(1.2rem, 2.6vw, 1.6rem);
+    align-self: center;
+  }
+  .leaving-note__hello {
+    font-size: clamp(1.3rem, 2.8vw, 1.8rem);
+  }
+  .board__hand {
+    left: auto;
+    right: 8%;
+    bottom: 2%;
+    width: 46%;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    text-align: right;
+  }
+  .board__doodle {
+    right: 42%;
+    bottom: 2%;
+  }
+  .board__sticker--penguins {
+    left: 5%;
+    top: 43%;
+    width: 74px;
+  }
+  .board__sticker--star {
+    left: auto;
+    right: 5%;
+    top: 46%;
+    width: 66px;
+  }
+  .board__sticker--cat {
+    right: 4%;
+    top: -30px;
+    width: 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ending {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .ending__head {
+    max-width: 100%;
+  }
+  .board {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+    padding: 66px 7% 96px;
+    border-radius: 16px;
+  }
+  .polaroid--greatwall,
+  .polaroid--rio,
+  .polaroid--petra {
+    width: 84%;
+  }
+  .polaroid--greatwall {
+    align-self: flex-start;
+  }
+  .polaroid--rio {
+    align-self: flex-end;
+    margin-top: 0;
+  }
+  .polaroid--petra {
+    align-self: flex-start;
+  }
+  .leaving-note {
+    align-self: stretch;
+    font-size: 1.34rem;
+    margin-top: 8px;
+  }
+  .leaving-note__hello {
+    font-size: 1.5rem;
+  }
+  .board__sticker--penguins {
+    left: 3%;
+    top: 40%;
+    width: 68px;
+  }
+  .board__sticker--star {
+    right: 6%;
+    top: 45%;
+    width: 60px;
+  }
+  .board__sticker--cat {
+    right: 6%;
+    top: -34px;
+    width: 76px;
+  }
+  .board__hand {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: -20px;
+    text-align: center;
+  }
+  .board__hand svg {
+    margin: 0.1rem auto 0;
+  }
+  .board__doodle {
+    display: none;
+  }
+  .ending__top {
+    margin-left: 0;
+    flex-basis: 100%;
+  }
+}
+
+/* ==========================================================================
+   DARK FILM RESTYLE — the ending reads as the final scene of the same movie
+   ========================================================================== */
+
+.ending {
+  z-index: 10;
+  padding-top: clamp(132px, 19vh, 220px);
+  background:
+    radial-gradient(70% 48% at 78% 0%, rgba(88, 102, 206, 0.5) 0%, rgba(88, 102, 206, 0) 70%),
+    radial-gradient(60% 40% at 12% 22%, rgba(118, 86, 178, 0.3) 0%, rgba(118, 86, 178, 0) 70%),
+    linear-gradient(180deg, #0a1027 0%, #0e163a 44%, #080c20 100%);
+  color: var(--ink);
+}
+
+.ending::before {
+  opacity: 0.18;
+  mix-blend-mode: overlay;
+}
+
+.ending::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 255, 255, 0.85) 50%, transparent 54%),
+    radial-gradient(1.2px 1.2px at 28% 9%, rgba(220, 230, 255, 0.7) 50%, transparent 54%),
+    radial-gradient(1.8px 1.8px at 44% 23%, rgba(255, 246, 228, 0.8) 50%, transparent 54%),
+    radial-gradient(1.1px 1.1px at 61% 6%, rgba(255, 255, 255, 0.7) 50%, transparent 54%),
+    radial-gradient(1.6px 1.6px at 7% 42%, rgba(225, 234, 255, 0.65) 50%, transparent 54%),
+    radial-gradient(1.3px 1.3px at 36% 34%, rgba(255, 255, 255, 0.6) 50%, transparent 54%),
+    radial-gradient(1.4px 1.4px at 52% 14%, rgba(255, 240, 214, 0.65) 50%, transparent 54%),
+    radial-gradient(1.2px 1.2px at 94% 28%, rgba(255, 255, 255, 0.55) 50%, transparent 54%);
+  background-size: 680px 420px;
+  background-repeat: repeat-x;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.ending__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.ending__head {
+  max-width: min(68%, 880px);
+}
+
+.ending__head .eyebrow {
+  color: var(--peach);
+}
+
+.ending__title {
+  color: #fbf4e4;
+  text-shadow: 0 10px 44px rgba(0, 0, 0, 0.6);
+}
+
+.ending__title em {
+  color: var(--rose);
+}
+
+.board {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(114, 130, 220, 0.34) 0%, rgba(114, 130, 220, 0) 46%),
+    radial-gradient(circle at 82% 78%, rgba(138, 98, 180, 0.3) 0%, rgba(138, 98, 180, 0) 56%),
+    linear-gradient(135deg, #1c2758 0%, #121b43 52%, #0b112b 100%);
+  box-shadow:
+    0 56px 96px -42px rgba(0, 0, 0, 0.92),
+    inset 0 0 0 1px rgba(186, 200, 255, 0.14),
+    inset 0 0 90px rgba(0, 0, 0, 0.5);
+}
+
+.board::before {
+  background-image: radial-gradient(rgba(206, 218, 255, 0.14) 1px, transparent 1.4px);
+  opacity: 0.42;
+}
+
+.board__tape {
+  opacity: 0.84;
+}
+
+.board__doodle {
+  color: rgba(216, 226, 255, 0.24);
+}
+
+.board__hand {
+  color: #ffd9a8;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
+}
+
+.leaving-note {
+  background:
+    linear-gradient(90deg, transparent 0 7.9%, rgba(190, 84, 60, 0.34) 7.9% 8.3%, transparent 8.3%),
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(26, 100, 110, 0.14) 31px 32px),
+    #efe5d3;
+  box-shadow:
+    0 34px 56px -24px rgba(0, 0, 0, 0.86),
+    0 8px 16px rgba(0, 0, 0, 0.4);
+  color: #3c3448;
+}
+
+.leaving-note__hello {
+  color: #262230;
+}
+
+.leaving-note__sign {
+  color: #b5523a;
+}
+
+.board__sticker--cat {
+  filter: drop-shadow(0 0.9vw 1vw rgba(0, 0, 0, 0.6));
+}
+
+.ending__foot {
+  color: var(--muted);
+}
+
+.ending__top {
+  color: #fbf4e4;
+  border-bottom-color: rgba(251, 244, 228, 0.35);
+}
+
+.ending__top:hover {
+  color: var(--rose);
+  border-color: var(--rose);
+}
+
+@media (max-width: 1024px) {
+  .ending__head {
+    max-width: 74%;
+  }
+}
+
+@media (max-width: 640px) {
+  .ending {
+    padding-top: clamp(230px, 27vh, 280px);
+  }
+  .ending__head {
+    max-width: 100%;
+  }
+}

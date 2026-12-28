@@ -1,0 +1,22 @@
+{
+  "name": "wonders-of-fav-wonder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A scroll-driven comparative road film: seven wonders and what each one means in us.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/caveat": "^6.0.1",
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/fraunces": "^6.0.1",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
